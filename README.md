@@ -18,15 +18,16 @@ back in every scene.
   coily hair pulled back. Nothing in the lock ever changes between renders.
 - **Style lock:** painterly digital portrait, brush grain, muted palette
   (ochre, terracotta, deep teal), matte finish.
-- **Light lock:** warm key light 45° left at 5600K, cool rim light right,
-  soft shadows.
+- **Light lock:** warm key light 45° left at 5600K, cool rim light right
+  at 7000K, one stop under the key, soft shadows.
 - **Prompt template:** named slots with defaults for pose, wardrobe, camera
   and scene, so any of them can change without breaking the face or the light.
 - **Three scenes:** the same Amara in a Lagos market stall, on a rooftop at
   golden hour, and in a library — proof the lock holds.
 - **Quality checklist:** concrete pass/fail checks (eye shape, brows,
-  nose/lips, skin, light direction, palette creep, hands, texture noise) so a
-  reader can tell a good render from a drifted one.
+  nose/lips, skin, hair, same face across scenes, light direction, palette
+  creep, hands, texture noise) so a reader can tell a good render from a
+  drifted one.
 - **Reusable:** swap the FACE LOCK block for another character and the rest of
   the formula still works.
 
@@ -36,7 +37,7 @@ back in every scene.
 python3 -P -s main.py
 ```
 
-This writes the formula (991 characters of UTF-8 text) to `/output/entry.txt`.
+This writes the formula (992 characters of UTF-8 text) to `/output/entry.txt`.
 The program is deterministic — two runs produce byte-identical output — and
 uses only the Python standard library. The output file is written with mode
 0644 so the grader can read it.
